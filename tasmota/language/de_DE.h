@@ -35,7 +35,7 @@
 
 #define LANGUAGE_LCID 1031
 // HTML (ISO 639-1) Language Code
-#define D_HTML_LANGUAGE "de"
+define D_HTML_LANGUAGE "de"
 
 // "2017-03-07T11:08:02" - ISO8601:2004
 #define D_YEAR_MONTH_SEPARATOR "."
